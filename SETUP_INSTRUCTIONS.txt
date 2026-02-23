@@ -1,0 +1,110 @@
+# 🚀 SETUP INSTRUCTIONS - COPY & PASTE METHOD
+
+## Step 1: Create Project Structure
+
+```bash
+mkdir health_risk_app
+cd health_risk_app
+mkdir templates
+```
+
+## Step 2: Create Backend File
+
+Create a file named **app.py** and copy the entire code from **COMPLETE_CODE.py**
+
+## Step 3: Create Frontend File
+
+Create **templates/index.html** and copy the entire code from **FRONTEND_CODE.html**
+
+## Step 4: Create Requirements File
+
+Create **requirements.txt** with these two lines:
+```
+Flask==3.0.0
+Flask-CORS==4.0.0
+```
+
+## Step 5: Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+## Step 6: Run the Application
+
+```bash
+python app.py
+```
+
+## Step 7: Open Browser
+
+Go to: **http://localhost:5000**
+
+---
+
+## Complete File Structure Should Look Like:
+
+```
+health_risk_app/
+├── app.py                    # Backend code (from COMPLETE_CODE.py)
+├── templates/
+│   └── index.html            # Frontend code (from FRONTEND_CODE.html)
+├── requirements.txt          # Dependencies
+└── health_risk.db            # Auto-created on first run
+```
+
+---
+
+## Quick Copy Commands:
+
+**For Linux/Mac:**
+```bash
+# After downloading the files
+mkdir -p health_risk_app/templates
+cp COMPLETE_CODE.py health_risk_app/app.py
+cp FRONTEND_CODE.html health_risk_app/templates/index.html
+cd health_risk_app
+echo "Flask==3.0.0" > requirements.txt
+echo "Flask-CORS==4.0.0" >> requirements.txt
+pip install -r requirements.txt
+python app.py
+```
+
+**For Windows:**
+```cmd
+mkdir health_risk_app
+cd health_risk_app
+mkdir templates
+copy ..\COMPLETE_CODE.py app.py
+copy ..\FRONTEND_CODE.html templates\index.html
+echo Flask==3.0.0 > requirements.txt
+echo Flask-CORS==4.0.0 >> requirements.txt
+pip install -r requirements.txt
+python app.py
+```
+
+---
+
+## Troubleshooting:
+
+### "pip not found"
+```bash
+# Try python -m pip instead
+python -m pip install -r requirements.txt
+```
+
+### "Port 5000 already in use"
+Edit app.py, change the last line to:
+```python
+app.run(debug=True, host='0.0.0.0', port=5001)
+```
+Then use: http://localhost:5001
+
+### "Module Flask not found"
+```bash
+pip install Flask Flask-CORS
+```
+
+---
+
+**That's it! You're ready to use the app! 🎉**
